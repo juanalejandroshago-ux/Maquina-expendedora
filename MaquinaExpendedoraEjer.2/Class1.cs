@@ -7,6 +7,10 @@ namespace MaquinaExpendedoraEjer._2
 
     internal class Producto
     {
+        // use string para el nombre del producto ya que es cadena, double para el precio porque se van a necesitar hacer operaciones matematicas
+        // y int para la cantidad en inventario ya que son cantidades enteras
+        //para el encapsulamiento se usan atributos privados para proteger los datos y metodos publicos para acceder a ellos como el inventario 
+        //y asi modificar o solo leer los valores.
         // Atributos
         private string nombre;
         private double precio;
